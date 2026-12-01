@@ -17,7 +17,7 @@ DIST = ROOT / "dist"
 SITE = "https://randystephens.co"
 
 # Contact form: paste your Web3Forms access key here (see README).
-FORM_ACCESS_KEY = "YOUR-WEB3FORMS-ACCESS-KEY"
+FORM_ACCESS_KEY = "e0322c97-7bfa-4b1e-a988-d57bbcbb06d2"
 
 MD = lambda s: markdown.markdown(s, extensions=["smarty"])
 
