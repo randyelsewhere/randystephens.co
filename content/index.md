@@ -60,7 +60,7 @@ From construction to web design. Art director to creative strategist. Innovation
 
 [[stats
 Clarity before commitment | Assumptions surface before they become expensive commitments
-Fewer reversals | Assumptions surface before they become expensive commitments
+Fewer reversals | Decisions hold, because the people carrying them out understood them from the start
 Progress, not friction | The experience of working through something hard feels like progress, not friction
 ]]
 
